@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SensorTest</string>
+    <string name="capture_label">Captura de Foto</string>
+    <string name="open_label">Abrir câmera</string>
+    <string name="success_label">Foto capturada com sucesso!</string>
+    <string name="no_photo_label">Nenhuma foto capturada ainda</string>
+</resources>
